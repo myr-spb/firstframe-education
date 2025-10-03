@@ -5,7 +5,7 @@ const instructors = [
     name: 'Ivan Petrov',
     role: 'UI/UX Designer',
     bio: 'UI/UX Designer with 7+ years of experience in international startups.',
-    image: '/ph1.jpg',
+    image: '/ph1.png',
   },
   {
     name: 'Olena Koval',
